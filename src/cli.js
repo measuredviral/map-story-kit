@@ -1,4 +1,4 @@
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { once } from 'node:events';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { availableParallelism, tmpdir } from 'node:os';
@@ -81,6 +81,10 @@ async function main() {
     writeFileSync(join(dir, 'narration.txt'), story.scenes.map((s) => s.say).filter(Boolean).join('\n\n') + '\n');
     writeFileSync(join(dir, 'sources.txt'), [...new Set(story.scenes.map((s) => s.source).filter(Boolean))].join('\n') + '\n');
     console.log(`${target}\n${story.seconds.toFixed(1)} s of video in ${((Date.now() - began) / 1000).toFixed(0)} s`);
+    if (o.audio) {
+      const len = Number(spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', o.audio], { encoding: 'utf8' }).stdout);
+      if (Math.abs(len - story.seconds) > 0.5) console.log(`Note: the audio is ${len.toFixed(1)} s and the picture ${story.seconds.toFixed(1)} s. Set "seconds" in the scenes, or "wordsPerMinute", to match your voice.`);
+    }
   } finally { rmSync(tmp, { recursive: true, force: true }); }
 }
 main().catch((e) => { console.error(e.friendly || e.code?.startsWith('ERR_PARSE') ? e.message : e); process.exitCode = 1; });
