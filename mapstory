@@ -1,0 +1,5 @@
+#!/bin/sh
+# Runs the kit from any folder.
+root="$(cd "$(dirname "$0")" && pwd)"
+[ -d "$root/node_modules" ] || { echo "Run ./setup.sh first."; exit 1; }
+exec node "$root/src/cli.js" "$@"

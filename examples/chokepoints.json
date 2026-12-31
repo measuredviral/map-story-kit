@@ -1,0 +1,29 @@
+{
+  "title": "Why the price of fuel hangs on a few narrow strips of water",
+  "places": {
+    "Hormuz": [56.5, 26.55], "Malacca": [101.0, 2.9], "Singapore": [103.75, 1.2], "Bab el-Mandeb": [43.35, 12.6],
+    "Suez Canal": [32.4, 30.4], "Turkish Straits": [29.05, 41.1], "Danish Straits": [11.0, 55.6], "Panama Canal": [-79.7, 9.1],
+    "Cape of Good Hope": [18.5, -34.4]
+  },
+  "scenes": [
+    { "say": "Over 80 percent of the world's trade, by volume, moves by sea. The ocean looks endless.", "source": "UNCTAD, press release, Sep 2025" },
+    { "say": "But the ships keep squeezing through the same few gates.", "heading": "Seven gates", "source": "Chokepoints as listed by the U.S. EIA",
+      "pins": [{ "at": "Panama Canal", "label": "Panama", "side": "left" }, { "at": "Danish Straits", "label": "Danish Straits", "side": "left" }, { "at": "Turkish Straits", "label": "Turkish Straits" }, { "at": "Suez Canal", "label": "Suez", "side": "left" }, { "at": "Bab el-Mandeb", "label": "Bab el-Mandeb", "side": "left" }, { "at": "Hormuz", "label": "Hormuz" }, { "at": "Malacca", "label": "Malacca" }] },
+    { "say": "Hormuz. At its narrowest it is 21 miles wide, and each shipping lane is only two.", "heading": "Strait of Hormuz", "view": { "center": "Hormuz", "width_km": 620 }, "highlight": ["Iran", "Oman"],
+      "labels": [{ "at": [57.7, 27.45], "text": "Iran" }],
+      "lines": [{ "through": [[52.3, 26.6], [54.6, 25.95], [55.9, 26.25], [56.5, 26.6], [56.85, 26.2], [57.2, 25.3], [58.8, 24.7]] }],
+      "number": { "value": 21, "suffix": " mi", "label": "across at the narrowest point" }, "source": "U.S. EIA, Today in Energy" },
+    { "say": "Then came the conflict of 2026. Oil through the strait fell by about three quarters, and by autumn less than half was back.", "heading": "Oil through Hormuz",
+      "highlight": ["Iran", "Oman"],
+      "labels": [{ "at": [57.7, 27.45], "text": "Iran" }],
+      "bars": [{ "label": "Oct–Dec 2025", "value": 21.6, "show": "21.6" }, { "label": "Apr–Jun 2026", "value": 5.1, "show": "5.1" }, { "label": "Jul–Sep 2026", "value": 9.1, "show": "9.1" }], "source": "U.S. EIA, STEO. Million barrels a day, estimates" },
+    { "say": "Malacca carries even more in a normal year. Near Singapore it is less than two miles wide.", "heading": "Strait of Malacca", "view": { "center": "Malacca", "width_km": 1900 }, "highlight": ["Malaysia", "Indonesia"], "labels": [{ "at": [102.3, 4.2], "text": "Malaysia" }, { "at": [101.5, 0.45], "text": "Indonesia" }],
+      "lines": [{ "through": [[94.6, 6.2], [97.6, 5.7], [100.3, 3.5], [102.2, 1.95], [103.6, 1.15], [104.35, 1.3], [105.1, 2.4], [106.2, 4.6]] }], "pins": [{ "at": "Singapore", "label": "1.7 miles" }],
+      "number": { "value": 22.5, "label": "million barrels of oil a day, 2024" }, "source": "U.S. EIA, World Oil Transit Chokepoints" },
+    { "say": "And when ships avoid the Red Sea, the way to Europe goes all around Africa.", "heading": "The long way", "view": { "center": [20, 6], "width_km": 18500 },
+      "lines": [{ "through": [[56, 25.8], [60.5, 22], [55, 12], [46.5, -8], [41.5, -18], [36.5, -28], [27, -35.6], [17, -36.2], [6, -18], [-6, 0], [-18.5, 14], [-15.5, 30], [-11, 41], [-6, 48.6], [1.4, 50.6]] }, { "through": [[60.5, 22], [52, 13.5], [43.4, 12.6], [38, 20.5], [32.6, 29.6], [32.4, 31.6], [18, 35.2], [4, 37.6], [-5.6, 35.95], [-9.9, 37], [-10, 43.5], [-6, 48.6]], "dashed": true }],
+      "pins": [{ "at": "Cape of Good Hope", "label": "Cape of Good Hope", "side": "left" }] },
+    { "say": "You will never see these places from a gas station. But they are on the receipt.", "view": "world", "heading": "Seven gates, one price",
+      "pins": [{ "at": "Panama Canal" }, { "at": "Danish Straits" }, { "at": "Turkish Straits" }, { "at": "Suez Canal" }, { "at": "Bab el-Mandeb" }, { "at": "Hormuz" }, { "at": "Malacca" }] }
+  ]
+}

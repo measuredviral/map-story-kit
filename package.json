@@ -1,0 +1,22 @@
+{
+  "name": "map-story-kit",
+  "version": "1.0.0",
+  "description": "Turn a plain text scene file into an animated map video.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource/archivo": "^6.0.2",
+    "@napi-rs/canvas": "^1.2.1",
+    "d3-geo": "^3.1.2",
+    "d3-interpolate": "^3.0.2",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}
